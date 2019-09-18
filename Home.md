@@ -2,7 +2,7 @@ Masalah yang ingin diselesaikan:
 
 Sulitnya mendapatkan informasi saham yang terkumpul dalam satu file tanpa perlu loading halamn website
 
-Walaupun website berita sudah memisahkan berita ekonomo dengan berita kategori lain , tapi belum ada yang membedakan berita penting untuk pergerakan saham dan berita yang sama sekali tidak penting , misal berita tidak penting untuk pergerakan saham :+1: 
+Walaupun website berita sudah memisahkan berita ekonomo dengan berita kategori lain , tapi belum ada yang membedakan berita penting untuk pergerakan saham dan berita yang sama sekali tidak penting , misal berita tidak penting untuk pergerakan saham : 
 
 * https://finance.detik.com/berita-ekonomi-bisnis/d-4710234/sri-mulyani-menyesal-tak-bertemu-robot-sophia
 * https://finance.detik.com/berita-ekonomi-bisnis/d-4710568/suap-demi-keterima-jadi-pns-sudah-dianggap-wajar
