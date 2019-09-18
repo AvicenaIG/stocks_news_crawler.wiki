@@ -17,3 +17,6 @@ Tahap 2 - membuat dataset untuk klasifikasi "penting" dan "tidak penting"
 
 
 Tahap 3 - menggunakan model klasifikasi untuk menentukan apakah berita "penting" atau "tidak penting" untuk pergerakan saham
+
+
+output yang dihasilkan adalah file csv berisi berita penting untuk pergerakan saham
