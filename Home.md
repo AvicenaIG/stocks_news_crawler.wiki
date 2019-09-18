@@ -1,0 +1,1 @@
+Tujuan program bisa menjelajahi website -website berita seperti detik.com . beritasatu.com dsb dan bisa mengambil informasi yang berkaitan dengan saham
